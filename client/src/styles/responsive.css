@@ -1,0 +1,70 @@
+/* Responsive Design - Media Queries */
+
+/* Mobile devices - max 480px */
+@media (max-width: 480px) {
+    .hero-text {
+        padding: 20px !important;
+    }
+
+    .hero-button {
+        padding: 10px 20px !important;
+        font-size: 14px !important;
+    }
+
+    .features-grid {
+        grid-template-columns: 1fr !important;
+        gap: 15px !important;
+    }
+
+    .feature-card {
+        padding: 15px !important;
+    }
+
+    .featured-products {
+        grid-template-columns: 1fr !important;
+        gap: 15px !important;
+    }
+}
+
+/* Tablets - max 600px */
+@media (max-width: 600px) {
+    .hero {
+        padding: 30px 15px !important;
+    }
+
+    .features-section {
+        padding: 40px 20px !important;
+    }
+
+    .featured-section {
+        padding: 40px 20px !important;
+    }
+
+    .features-grid {
+        grid-template-columns: repeat(2, 1fr) !important;
+        gap: 12px !important;
+    }
+
+    .featured-products {
+        grid-template-columns: repeat(2, 1fr) !important;
+        gap: 12px !important;
+    }
+}
+
+/* Tablets to small laptops - max 768px */
+@media (max-width: 768px) {
+    .hero-container {
+        flex-direction: column !important;
+    }
+
+    .featured-products {
+        grid-template-columns: repeat(3, 1fr) !important;
+    }
+}
+
+/* General responsive utilities */
+@media (max-width: 1024px) {
+    body {
+        font-size: 15px;
+    }
+}
